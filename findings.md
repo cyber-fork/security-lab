@@ -21,7 +21,7 @@
 | 5432 | postgresql | PostgreSQL 8.3.x | Old database; SSL cert expired in 2010 |
 | 5900 | vnc | VNC (protocol 3.3) | Remote desktop with old password-only login |
 | 6000 | X11 | X11 | Exposed, but access denied |
-| 6667 | irc | UnrealIRCd 3.2.8.1 | Run searchsploit unrealircd |
+| 6667 | irc | UnrealIRCd 3.2.8.1 | Known backdoor in this version (searchsploit: Backdoor Command Execution), allows remote command execution with no login; DoS and config issues listed apply to Windows builds |
 | 6697 | irc | UnrealIRCd | Same software as 6667 |
 | 8009 | ajp13 | Apache Jserv | Tomcat connector exposed |
 | 8180 | http | Tomcat 5.5 | Old Tomcat; check for admin pages |
