@@ -17,7 +17,7 @@
 | 2049 | nfs | NFS 2-4 | Network file sharing; check what is exported |
 | 2121 | ftp | ProFTPD 1.3.1 | Old FTP server; run searchsploit |
 | 3306 | mysql | MySQL 5.0.51a | Very old database exposed to the network |
-| 3632 | distccd | distcc 4.2.4 | Build service exposed; run searchsploit distcc |
+| 3632 | distccd | distcc 4.2.4 | distccd exposed with no authentication; known remote command execution (searchsploit: DistCC Daemon - Command Execution) |
 | 5432 | postgresql | PostgreSQL 8.3.x | Old database; SSL cert expired in 2010 |
 | 5900 | vnc | VNC (protocol 3.3) | Remote desktop with old password-only login |
 | 6000 | X11 | X11 | Exposed, but access denied |
