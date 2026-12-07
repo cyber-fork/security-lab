@@ -5,7 +5,7 @@
 | 23 | telnet | Linux telnetd | Plain-text login, passwords can be sniffed |
 | 25 | smtp | Postfix smtpd | SSLv2 supported (weak, from nmap); VRFY enabled, reveals valid users |
 | 53 | domain | ISC BIND 9.4.2 | Very old DNS server; reveals its version |
-| 80 | http | Apache 2.2.8 | Old web server; check which apps it hosts |
+| 80 | http | Apache 2.2.8 | Apache 2.2.8 / PHP 5.2.4 (both ~15 years old); exposes phpMyAdmin, phpinfo.php, TWiki, WebDAV and a /test folder; directory listing enabled |
 | 111 | rpcbind | RPC | Lists other RPC services to anyone who asks |
 | 139 | netbios-ssn | Samba 3.X-4.X | File sharing exposed; see port 445 |
 | 445 | netbios-ssn | Samba 3.0.20 | In range for a known command-execution flaw (searchsploit); SMB signing disabled |
